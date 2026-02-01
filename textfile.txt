@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Valentine ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        button {
+            font-size: 18px;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        .yes {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        .yes:hover {
+            background-color: #ff1f4a;
+            transform: scale(1.05);
+        }
+
+        .no {
+            background-color: white;
+            color: #ff4d6d;
+        }
+
+        .no:hover {
+            transform: scale(1.05);
+        }
+
+        #message {
+            margin-top: 25px;
+            font-size: 22px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Hey My Love ❤️</h1>
+    <p>You make my world more beautiful every day.</p>
+    <h2>Will you be my Valentine? 💖</h2>
+
+    <button class="yes" onclick="yesClicked()">Yes 💕</button>
+    <button class="no" onclick="noClicked()">No 🙈</button>
+
+    <div id="message"></div>
+</div>
+
+<script>
+    function yesClicked() {
+        const msg = document.getElementById("message");
+        msg.style.display = "block";
+        msg.innerHTML = "Yay! 💞 I can’t wait to make beautiful memories with you 🌹✨";
+    }
+
+    function noClicked() {
+        const msg = document.getElementById("message");
+        msg.style.display = "block";
+        msg.innerHTML = "That’s okay… I still care about you 💔";
+    }
+</script>
+
+</body>
+</html>
